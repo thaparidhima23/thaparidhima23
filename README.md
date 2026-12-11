@@ -7,9 +7,9 @@
 
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/thaparidhima23/thaparidhima23/main/activity-header.svg" alt="Activity Header" width="100%" />
+  <img src="./activity-header.svg?v=5" alt="Activity Header" width="100%" />
   <br/>
-  <img src="https://raw.githubusercontent.com/thaparidhima23/thaparidhima23/output/dist/github-snake-dark.svg" alt="Contribution Snake" width="100%" />
+  <img src="https://raw.githubusercontent.com/thaparidhima23/thaparidhima23/output/dist/github-snake-dark.svg?v=5" alt="Contribution Snake" width="100%" />
   <br/>
-  <img src="https://raw.githubusercontent.com/thaparidhima23/thaparidhima23/main/activity-footer.svg" alt="Activity Footer" width="100%" />
+  <img src="./activity-footer.svg?v=5" alt="Activity Footer" width="100%" />
 </div>
