@@ -1,0 +1,5 @@
+<svg width="880" height="48" viewBox="0 0 880 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <line x1="0" y1="24" x2="880" y2="24" stroke="#451a03" stroke-width="1.5" />
+  <rect x="310" y="6" width="260" height="36" rx="8" fill="#161b22" stroke="#92400e" stroke-width="1.5" />
+  <text x="440" y="29" text-anchor="middle" fill="#f8fafc" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="15" font-weight="700" letter-spacing="1.5"><tspan fill="#ff0000">//</tspan> TECH STACK <tspan fill="#ff0000">//</tspan></text>
+</svg>
