@@ -22,6 +22,8 @@
 </div>
 
 
+<br/><br/>
+
 <div align="center">
   <img src="./activity-header.svg?v=5" alt="Activity Header" width="100%" />
   <br/>
