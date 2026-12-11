@@ -3,7 +3,7 @@
   <rect x="0.5" y="0.5" width="879" height="71" rx="11.5" stroke="#92400e" />
   <text x="852" y="37" text-anchor="end" fill="#b45309" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="0.5">the snake eats my commits</text>
   <line x1="28" y1="54" x2="852" y2="54" stroke="#451a03" stroke-width="1.5" />
-  <rect x="28" y="53" width="110" height="2.5" rx="1.25" fill="#ef4444">
+  <rect x="28" y="53" width="110" height="2.5" rx="1.25" fill="#ff0000">
     <animate attributeName="x" values="28;742;28" dur="7s" repeatCount="indefinite" />
   </rect>
 </svg>
