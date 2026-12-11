@@ -1,9 +1,9 @@
 <svg width="880" height="72" viewBox="0 0 880 72" fill="none" xmlns="http://www.w3.org/2000/svg">
   <rect width="880" height="72" rx="12" fill="#0d1117" />
-  <rect x="0.5" y="0.5" width="879" height="71" rx="11.5" stroke="#78350f" />
+  <rect x="0.5" y="0.5" width="879" height="71" rx="11.5" stroke="#92400e" />
   <text x="852" y="37" text-anchor="end" fill="#b45309" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" letter-spacing="0.5">the snake eats my commits</text>
   <line x1="28" y1="54" x2="852" y2="54" stroke="#451a03" stroke-width="1.5" />
-  <rect x="28" y="53" width="110" height="2.5" rx="1.25" fill="#ff6b00">
+  <rect x="28" y="53" width="110" height="2.5" rx="1.25" fill="#ef4444">
     <animate attributeName="x" values="28;742;28" dur="7s" repeatCount="indefinite" />
   </rect>
 </svg>
