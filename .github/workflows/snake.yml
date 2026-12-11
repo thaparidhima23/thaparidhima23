@@ -16,6 +16,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
       - name: Generate GitHub Contributions Snake
         uses: Platane/snk@v3
         with:
@@ -28,7 +31,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git checkout --orphan output
-          git reset
+          git rm -rf . || true
           git add -f dist/github-snake-dark.svg
           git commit -m "Update contribution snake"
           git push -f origin output
