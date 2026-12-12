@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./ridhima-banner.gif" alt="Ridhima Thapa Banner" width="100%" />
+  <img src="./ridhima-banner.gif.gif" alt="Ridhima Thapa Banner" width="100%" />
 </div>
 
 <br/>
